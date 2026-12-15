@@ -128,12 +128,12 @@
     }
     function fit() {
       var c = byId[state.current], S = c.stage;
+      root.classList.toggle('fd-narrow', root.clientWidth < 760 || root.clientWidth < root.clientHeight * 0.95);
       var bw = stageBox.clientWidth, bh = stageBox.clientHeight;
       if (!bw || !bh) return;
       var padTop = Math.min(48, bh * 0.07);
       var k = Math.min(bw / S.w, (bh - padTop) / S.h);
       stage.style.width = Math.floor(S.w * k) + 'px'; stage.style.height = Math.floor(S.h * k) + 'px';
-      root.classList.toggle('fd-narrow', root.clientWidth < 760 || root.clientWidth < root.clientHeight * 0.95);
     }
 
     /* ---------- wardrobe ---------- */
