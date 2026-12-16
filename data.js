@@ -123,7 +123,7 @@ window.FROZEN_DRESSUP_DATA = {
     },
     {
      "id": "elsa_s_brown",
-     "label": "Brown shoes",
+     "label": "Brown boots",
      "slot": "shoes",
      "thumb": "assets/elsa/t_elsa_s_brown.webp",
      "layers": [

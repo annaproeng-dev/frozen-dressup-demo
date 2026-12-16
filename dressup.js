@@ -9,8 +9,8 @@
     return s && s.src ? s.src.replace(/[^\/]*$/, '') : '';
   })();
 
-  var SLOT_LABEL = { dress: 'Dresses', shoes: 'Shoes', crown: 'Tiara', top: 'Tops', pants: 'Trousers', hat: 'Hats' };
-  var SLOT_NONE = { dress: 'No dress', shoes: 'No shoes', crown: 'No tiara', top: 'No top', pants: 'No trousers', hat: 'No hat' };
+  var SLOT_LABEL = { dress: 'Dresses', shoes: 'Shoes', crown: 'Tiara', top: 'Tops', pants: 'Trousers & shorts', hat: 'Hats' };
+  var SLOT_NONE = { dress: 'No dress', shoes: 'No shoes', crown: 'No tiara', top: 'No top', pants: 'No trousers or shorts', hat: 'No hat' };
   var SLOT_ORDER = ['dress', 'top', 'pants', 'shoes', 'hat', 'crown'];
 
   function el(tag, cls, attrs) {
