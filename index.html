@@ -11,9 +11,13 @@
   /* the board fills this box: give it any size you like when embedding */
   #board { width: 100vw; height: 100vh; }
   #board .fd-root { border-radius: 0; }
+  .fd-shop-back{position:fixed;left:12px;top:12px;z-index:50;display:inline-flex;align-items:center;padding:8px 16px;border-radius:999px;background:#1d5c3a;color:#fff;font:800 15px/1.2 'Nunito',Arial,sans-serif;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+  .fd-shop-back:hover{background:#2c7a4e}
 </style>
 </head>
 <body>
+<a class="fd-shop-back" id="fd-shop-back" href="https://eslkidsonline.com/phonicsshop" target="_top" hidden>← Phonics Shop</a>
+<script>if (window.top === window.self) document.getElementById('fd-shop-back').hidden = false;</script>
 <div id="board" data-frozen-dressup data-buy-url="https://eslkidsonline.com/phonicsshop"></div>
 <script src="data.js?v=3"></script>
 <script src="dressup.js?v=3"></script>
